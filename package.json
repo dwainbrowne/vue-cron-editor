@@ -15,7 +15,7 @@
     "cron-validator": "^1.1.1",
     "cronstrue": "^1.94.0",
     "vue": "^2.6.10",
-    "vuetify": "^2.2.28"
+    "vuetify": "^3.0.0"
   },
   "devDependencies": {
     "@types/jest": "^24.0.19",
